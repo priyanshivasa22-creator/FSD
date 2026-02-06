@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="logo">MyShop</div>
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li class="cart">🛒 Cart: <span id="cart-count">0</span></li>
+    </ul>
+</nav>
+
+<!-- Products Section -->
+<section class="products">
+    <div class="product-card">
+        <h3>Smartphone</h3>
+        <p>Price: ₹<span class="price">15000</span></p>
+        <button onclick="addToCart(15000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <h3>Laptop</h3>
+        <p>Price: ₹<span class="price">90000</span></p>
+        <button onclick="addToCart(50000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <h3>Headphones</h3>
+        <p>Price: ₹<span class="price">3000</span></p>
+        <button onclick="addToCart(3000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <h3>Ipad</h3>
+        <p>Price: ₹<span class="price">70000</span></p>
+        <button onclick="addToCart(3000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <h3>Smart Watch</h3>
+        <p>Price: ₹<span class="price">30000</span></p>
+        <button onclick="addToCart(3000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <h3>Speaker</h3>
+        <p>Price: ₹<span class="price">3000</span></p>
+        <button onclick="addToCart(3000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <h3>Television</h3>
+        <p>Price: ₹<span class="price">60000</span></p>
+        <button onclick="addToCart(3000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <h3>Air Conditioner</h3>
+        <p>Price: ₹<span class="price">50000</span></p>
+        <button onclick="addToCart(3000)">Add to Cart</button>
+    </div>
+</section>
+
+<!-- Total Price -->
+<h2 class="total">Total Price: ₹<span id="total-price">0</span></h2>
+
+<script src="script.js"></script>
+</body>
+</html>
